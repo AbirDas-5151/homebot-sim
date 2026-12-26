@@ -23,7 +23,9 @@ setup(
         ],
     },
     entry_points={
-        'console_scripts': ['heartbeat = homebot_basics.heartbeat:main',
+                'console_scripts': [
+            'heartbeat = homebot_basics.heartbeat:main',
+            'closest_obstacle = homebot_basics.closest_obstacle:main', 
         ],
     },
 )
