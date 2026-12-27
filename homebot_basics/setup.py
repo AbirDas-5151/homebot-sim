@@ -25,7 +25,8 @@ setup(
     entry_points={
                 'console_scripts': [
             'heartbeat = homebot_basics.heartbeat:main',
-            'closest_obstacle = homebot_basics.closest_obstacle:main', 
+            'closest_obstacle = homebot_basics.closest_obstacle:main',
+            'drive = homebot_basics.drive:main', 
         ],
     },
 )
