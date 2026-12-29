@@ -27,6 +27,7 @@ setup(
             'heartbeat = homebot_basics.heartbeat:main',
             'closest_obstacle = homebot_basics.closest_obstacle:main',
             'drive = homebot_basics.drive:main', 
+            'stop_before_wall = homebot_basics.stop_before_wall:main',
         ],
     },
 )
